@@ -1,0 +1,15 @@
+.app-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+#container {
+    display: flex;
+    flex: 1;
+    overflow: hidden;
+}
+@media (max-width: 768px) {
+    #container {
+        flex-direction: column;
+    }
+}
